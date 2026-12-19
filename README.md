@@ -28,6 +28,11 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
+## Featured Projects
+
+- **[Taskflow](https://github.com/shivamadii/task-manager)** — Responsive task manager built with HTML, CSS, and JavaScript; saves tasks in your browser.
+- **[Python Expense Tracker](https://github.com/shivamadii/python-expense-tracker)** — Command-line expense tracker using Python and CSV, with category summaries.
+
 ## GitHub Stats
 
 <div align="center">
@@ -36,10 +41,6 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamadii&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
-
-## Featured Work
-
-My featured projects will appear here as I publish and improve them.
 
 ## Connect
 
